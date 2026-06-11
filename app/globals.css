@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-lora: var(--font-lora);
+  --font-nunito: var(--font-nunito);
+}
+
+body {
+  font-family: var(--font-nunito), sans-serif;
+  background-color: #FDF6E3;
+  color: #1C2B3A;
+}
